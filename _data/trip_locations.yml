@@ -47,3 +47,8 @@ CN-SH:
   name: "Shanghai"
   lat: 31.2304
   lng: 121.4737
+
+GU-GU:
+  name: "Guam"
+  lat: 13.4443
+  lng: 144.7937
