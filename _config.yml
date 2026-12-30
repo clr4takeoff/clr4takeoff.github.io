@@ -26,8 +26,8 @@ url                      : "https://clr4takeoff.github.io" # the base hostname &
 baseurl                  : ""
 repository               : clr4takeoff/clr4takeoff.github.io
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : "/assets/images/header/enjoy.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
-masthead_title           : " " # overrides the website title displayed in the masthead, use " " for no title
+logo                     : # 로고 이미지 대신 masthead_title 글자를 표시
+masthead_title           : "즐겁다" # overrides the website title displayed in the masthead, use " " for no title
 breadcrumbs              : # true, false (default)
 words_per_minute         : 200
 enable_copy_code_button  : # true, false (default)
@@ -231,7 +231,7 @@ timezone: Asia/Seoul
 
 
 # Pagination with jekyll-paginate
-paginate: 5 # amount of posts to show
+paginate: 10 # amount of posts to show
 paginate_path: /page:num/
 
 # Pagination with jekyll-paginate-v2
