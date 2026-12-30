@@ -55,7 +55,7 @@ search: false
 
 // 제목 색상 오버라이드
 .archive__item-title a {
-  color: #3b71b0;
+  color: var(--text-strong);
 }
 
 // --- Trip map popup (세련된 카드 스타일) ---
@@ -366,10 +366,6 @@ search: false
   color: #94a3b8;
 }
 
-html[data-sky="night"] .trip-pins__item {
-  color: #a9c4f5;
-}
-
 // --- 같은 폴더 글 이전/다음 이동 ---
 .folder-nav {
   display: flex;
@@ -421,8 +417,4 @@ html[data-sky="night"] .trip-pins__item {
 .folder-nav__count {
   flex: none;
   color: #94a3b8;
-}
-
-html[data-sky="night"] .folder-nav__link {
-  color: #a9c4f5;
 }
