@@ -142,3 +142,52 @@
   z-index: 10;
   transform: translateY(-50%);
 }
+
+/* 스티커와 레이더 나란히 배치 (좁으면 위아래) */
+.about-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.about-row .about-sticker {
+  order: 1; /* 레이더 오른쪽(좁은 화면에서는 아래) */
+  flex: 0 1 260px;
+  width: 260px;
+  max-width: 80%;
+  height: auto;
+  transform: rotate(4deg);
+  filter: drop-shadow(0 10px 14px rgba(16, 35, 60, 0.25));
+}
+
+.about-row #radar-panel {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+/* 나란히 놓을 자리를 위해 오른쪽 여백 제거 */
+@media (min-width: 1024px) {
+  .archive:has(.about-row) { padding-inline-end: 0; }
+}
+
+/* 넓은 화면: 스티커를 키워 레이더 가장자리에 살짝 걸치기 */
+@media (min-width: 1024px) {
+  .about-row { flex-wrap: nowrap; gap: 0; }
+
+  .about-row .about-sticker {
+    position: relative;
+    z-index: 2;
+    /* 1024px 근처에서는 작아져 레이더 제목을 덜 가림 */
+    flex: 0 0 clamp(220px, calc(75vw - 620px), 340px);
+    width: clamp(220px, calc(75vw - 620px), 340px);
+    max-width: none;
+    margin-left: -90px;
+    margin-right: 48px;
+    pointer-events: none; /* 레이더 마우스 동작을 가리지 않게 */
+  }
+
+  .about-row #radar-panel { flex-basis: 0; }
+}
