@@ -12,13 +12,15 @@ layout: archive
   {% assign posts = site.posts %}
 {% endif %}
 
-{% assign entries_layout = page.entries_layout | default: 'list' %}
-
-<div class="entries-{{ entries_layout }}">
+<ol class="flight-log">
   {% for post in posts %}
-    {% include archive-single.html type=entries_layout %}
+    <li class="flight-log__item">
+      <span class="flight-log__mark" aria-hidden="true">{% if forloop.first %}<svg viewBox="0 0 24 24" width="23" height="23" fill="currentColor"><path d="M21 16v-2l-8-5V3.500a1.500 1.500 0 0 0-3 0V9l-8 5v2l8-2.500V19l-2 1.500V22l3.500-1 3.500 1v-1.500L13 19v-5.500z"/></svg>{% endif %}</span>
+      <time class="flight-log__date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+      <h2 class="flight-log__title no_toc"><a href="{{ post.url | relative_url }}" rel="permalink">{{ post.title }}</a></h2>
+    </li>
   {% endfor %}
-</div>
+</ol>
 
 {% include paginator.html %}
 
