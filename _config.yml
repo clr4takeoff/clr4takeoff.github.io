@@ -27,7 +27,7 @@ baseurl                  : ""
 repository               : clr4takeoff/clr4takeoff.github.io
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : # 로고 이미지 대신 masthead_title 글자를 표시
-masthead_title           : "즐겁다" # overrides the website title displayed in the masthead, use " " for no title
+masthead_title           : " " # 헤더에서 블로그 이름 숨김
 breadcrumbs              : # true, false (default)
 words_per_minute         : 200
 enable_copy_code_button  : # true, false (default)

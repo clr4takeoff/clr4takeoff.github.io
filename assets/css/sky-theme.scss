@@ -103,6 +103,23 @@ html[data-sky="night"] .night-sky { display: block; }
   .archive, .page, .page__related { padding-inline-start: 2.5em; }
 }
 
+// 화면 오른쪽 여백: 사이드바를 60px, 본문을 40px 줄이고 오른쪽에 100px을 남긴다
+@media (min-width: 1280px) {
+  #main .sidebar { width: 222px; }
+  #main > .archive, #main > .page, #main > .page__related { width: calc(100% - 340px); margin-inline-end: 100px; }
+  .masthead__inner-wrap { padding-inline-end: calc(1em + 100px); }
+}
+
+// 상단바를 뺀 글자를 조금 작게
+@media (min-width: 1024px) {
+  html { font-size: 14.72px; }  // 16px의 92%, rem 크기까지 함께 줄어든다
+  .masthead { font-size: 16px; }
+}
+@media (min-width: 1280px) {
+  html { font-size: 16.56px; }  // 18px의 92%
+  .masthead { font-size: 18px; }
+}
+
 // 비행기 창문 프레임: 일몰·밤에는 하늘색에 맞춰 톤 조정
 html[data-sky="sunset"] .author__avatar > a { border-color: #bdbcc4; }
 html[data-sky="night"] .author__avatar > a { border-color: #a9b2c6; }
