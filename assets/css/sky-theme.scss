@@ -100,7 +100,7 @@ html[data-sky="night"] .night-sky { display: block; }
 
 @media (min-width: 1024px) {
   .sidebar { border-inline-end: 1px solid var(--line); }
-  .archive, .page { padding-inline-start: 2.5em; }
+  .archive, .page, .page__related { padding-inline-start: 2.5em; }
 }
 
 // 비행기 창문 프레임: 일몰·밤에는 하늘색에 맞춰 톤 조정
